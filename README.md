@@ -4,11 +4,11 @@
 
 I build harnesses for AI agents: fail-closed tool authorization, signed receipts, adversarial tests.
 
-[Try the live sandbox](https://sandbox.auditgpt.ai/?scenario=prod-drop-table&step=1) · [AuditGPT](https://auditgpt.ai) · [LinkedIn](https://www.linkedin.com/in/nickaltstein/) · [Email](mailto:nickaltstein@gmail.com)
+[Try the sandbox demo](https://sandbox.auditgpt.ai/?scenario=prod-drop-table&step=1) · [AuditGPT](https://auditgpt.ai) · [LinkedIn](https://www.linkedin.com/in/nickaltstein/) · [Email](mailto:nickaltstein@gmail.com)
 
 ## Try it in your browser
 
-Open the [blocked-call demo](https://sandbox.auditgpt.ai/?scenario=prod-drop-table&step=1), inspect why the simulated database call was denied, then verify its receipt. Change one byte and run verification again.
+Open the [blocked-call demo](https://sandbox.auditgpt.ai/?scenario=prod-drop-table&step=1), inspect why the simulated database call was denied, then check its receipt. Change one byte and run the check again.
 
 ## Featured projects
 
